@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { CreditCard, Calendar, Lock, Smartphone, ShieldCheck, Mail } from 'lucide-react';
+import { CreditCard, Calendar, Lock, Smartphone, Mail } from 'lucide-react';
 
 export default function CO7Screen({ onNext, onBack }: { onNext: () => void; onBack: () => void }) {
   return (

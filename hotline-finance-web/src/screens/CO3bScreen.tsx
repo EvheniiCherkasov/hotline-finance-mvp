@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+// import { motion } from 'framer-motion';
 import { ChevronDown, ShieldCheck } from 'lucide-react';
 import CheckoutHeader from '../components/CheckoutHeader';
 

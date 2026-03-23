@@ -1,4 +1,4 @@
-import { ArrowLeft, HelpCircle, ShieldCheck } from 'lucide-react';
+import { ArrowLeft, HelpCircle } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 interface CheckoutHeaderProps {
@@ -24,7 +24,6 @@ export default function CheckoutHeader({
   onBack, 
   step, 
   totalSteps = 8, 
-  title, 
   subtitle 
 }: CheckoutHeaderProps) {
   const progress = (step / totalSteps) * 100;

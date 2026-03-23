@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ChevronRight } from 'lucide-react';
+// import { ChevronRight } from 'lucide-react';
 import CheckoutHeader from '../components/CheckoutHeader';
 
 export default function CO1Screen({ onNext, onBack, plate }: { onNext: () => void; onBack: () => void; plate: string }) {

@@ -78,8 +78,8 @@ function App() {
           {currentStep === 'co4' && <CO4Screen onNext={nextStep} onBack={prevStep} />}
           {currentStep === 'co5' && <CO5Screen onNext={nextStep} onBack={prevStep} />}
           {currentStep === 'co6' && <CO6Screen onNext={nextStep} onBack={prevStep} />}
-          {currentStep === 'co7' && <CO7Screen onBack={prevStep} onSuccess={() => setCurrentStep('success')} />}
-          {currentStep === 'success' && <SuccessScreen onHome={() => setCurrentStep('landing')} />}
+          {currentStep === 'co7' && <CO7Screen onBack={prevStep} onNext={() => setCurrentStep('success')} />}
+          {currentStep === 'success' && <SuccessScreen onReset={() => setCurrentStep('landing')} />}
         </motion.div>
       </AnimatePresence>
     </div>

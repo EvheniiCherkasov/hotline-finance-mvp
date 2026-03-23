@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Trash2, Plus, Info } from 'lucide-react';
+import { Trash2, Plus } from 'lucide-react';
 import CheckoutHeader from '../components/CheckoutHeader';
 
 interface UpsellCard {
